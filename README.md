@@ -1,6 +1,4 @@
-# CodexImmortal Master
-
-[![CI](https://github.com/calebfbyker-lab/codeximmortalmaster/actions/workflows/ci.yml/badge.svg)](https://github.com/calebfbyker-lab/codeximmortalmaster/actions/workflows/ci.yml)
+# CodexImmortal Master Agentic Prototype
 
 **A governed multi-agent AI platform — post-quantum cryptography, Byzantine fault-tolerant agent orchestration, sharded distributed storage, and cryptographically attested audit trails.**
 
